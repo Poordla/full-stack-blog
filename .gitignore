@@ -1,3 +1,14 @@
+##############################
+#  🧩 GLOBAL SETTINGS
+##############################
+
+# Environment variables
+*.env
+*.env.local
+*.env.development.local
+*.env.production.local
+*.env.test.local
+
 # Logs
 logs
 *.log
@@ -7,18 +18,147 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Dependency directories
+node_modules/
+jspm_packages/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv files
+.env.test
+.env.backup
+
+##############################
+#  🧱 FRONTEND (React / Vite)
+##############################
+
+# Build output
+client/dist/
+client/build/
+
+# Local dev environment files
+client/.env
+client/.env.*.local
+
+# IDE/OS files
+client/.vscode/
+client/.idea/
+client/.DS_Store
+client/Thumbs.db
+
+# Coverage / Testing
+client/coverage/
+client/.nyc_output/
+
+# Temporary files
+client/tmp/
+client/.cache/
+client/.parcel-cache/
+client/.eslintcache
+
+##############################
+#  ⚙️ BACKEND (Node.js / Express / Mongoose)
+##############################
+
+# Build artifacts
+backend/dist/
+backend/build/
+backend/.cache/
+
+# Environment configs
+backend/.env
+backend/.env.*.local
+
+# Local database or uploads
+backend/uploads/
+backend/temp/
+backend/data/
+backend/db.sqlite3
+
+# Mongoose debug logs
+backend/mongo*.log
+
+##############################
+#  🧰 COMMON / IDE FILES
+##############################
+
+# VSCode / JetBrains IDEs
+.vscode/
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+*.iml
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+##############################
+#  🔧 BUILD TOOLS / TEMP
+##############################
+
+# Transpiled output
+*.out/
+*.tmp/
+*.temp/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# PM2 logs
+pm2.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+.docker/
+*.tar
+
+# Misc cache
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+
+##############################
+#  📦 OTHER
+##############################
+
+# Local environment and runtime
+.envrc
+*.local
+*.bak
+*.backup
+*.old
+
+# Package lock (optional)
+# Uncomment if you use Yarn or pnpm and don't want npm lock
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
