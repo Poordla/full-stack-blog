@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+    background-size: 400% 400%;
+    animation: neonFlow 12s ease infinite;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: "Montserrat", sans-serif;
+}
+
+@keyframes neonFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.animatedButton{
+    animation-duration: 10000ms;
+}
+
+.ql-container{
+    border: none !important;
+}
+
+.ql-toolbar{
+    border: none !important;
+}
+
+.ql-editor{
+    border: none !important;
+}
